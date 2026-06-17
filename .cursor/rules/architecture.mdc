@@ -1,0 +1,47 @@
+# Architecture Rules
+
+Preferred architecture:
+
+* lightweight clean architecture
+* package-oriented design
+* composition over inheritance
+* strategy pattern for pricing policies
+
+Recommended package layout:
+
+internal/
+├── domain/
+├── pricing/
+├── timeutils/
+
+Pricing policies must implement:
+
+type PricingPolicy interface {
+Name() string
+IsApplicable(session ParkingSession) bool
+Calculate(session ParkingSession) Money
+}
+
+Pricing engine responsibilities:
+
+* evaluate all policies
+* filter applicable policies
+* compute all valid prices
+* return minimum price
+
+Keep architecture intentionally simple.
+
+Avoid:
+
+* repository pattern
+* service explosion
+* giant abstractions
+* unnecessary interfaces
+* enterprise architecture patterns
+
+Prefer:
+
+* focused structs
+* explicit logic
+* readable orchestration
+* small methods

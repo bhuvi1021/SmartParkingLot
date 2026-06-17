@@ -1,0 +1,34 @@
+---
+alwaysApply: false
+---
+# Testing Rules
+
+Use table-driven tests heavily.
+
+Required test coverage:
+
+* standard hourly pricing
+* peak-hour overlap
+* partial overlap logic
+* exact boundary times
+* loyalty discounts
+* overnight transitions
+* > 24 hour invalidation
+* vehicle multipliers
+* pricing conflict resolution
+* duration rounding
+
+Tests should:
+
+* verify deterministic outputs
+* validate edge cases
+* remain readable
+* avoid duplication
+
+Prefer:
+
+* focused unit tests
+* descriptive test names
+* explicit expected outputs
+
+Testing confidence is critical.

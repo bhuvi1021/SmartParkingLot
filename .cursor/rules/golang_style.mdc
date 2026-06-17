@@ -1,0 +1,49 @@
+---
+alwaysApply: true
+---
+# Golang Engineering Rules
+
+Write idiomatic Go.
+
+Requirements:
+
+* readable code
+* production-quality naming
+* small focused methods
+* explicit control flow
+* table-driven tests
+
+Money handling:
+
+* NEVER use float64 for money
+* use integer cents
+
+Example:
+type Money int64
+
+Use:
+
+* standard library time package
+* standard library testing package
+
+Avoid:
+
+* unnecessary generics
+* reflection
+* giant files
+* deeply nested logic
+* premature optimization
+* magic numbers
+
+Prefer:
+
+* composable utilities
+* deterministic functions
+* explicit validation
+* strong edge-case handling
+
+Code should feel:
+
+* senior-level
+* maintainable
+* intentionally crafted

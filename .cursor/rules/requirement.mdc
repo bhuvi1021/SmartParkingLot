@@ -1,0 +1,74 @@
+---
+alwaysApply: true
+---
+# Sahaj Smart Parking Lot Assignment Rules
+
+You are implementing a Smart Parking Lot billing engine in Golang.
+
+Core expectations:
+
+* strong domain modeling
+* clean architecture
+* maintainability
+* simplicity
+* extensibility
+* deterministic behavior
+* production-quality testing
+
+The assignment is primarily a:
+
+* domain modeling problem
+* pricing strategy problem
+* software design problem
+
+NOT:
+
+* a DSA problem
+* a framework exercise
+* a microservices exercise
+
+Important engineering principles:
+
+* prefer simplicity over clever abstractions
+* avoid overengineering
+* use pragmatic SOLID principles
+* keep packages focused and small
+* code should feel intentionally designed
+
+Technical constraints:
+
+* Golang only
+* standard library preferred
+* no DB
+* no REST APIs
+* no frameworks
+* no Docker/Kubernetes
+* no dependency injection frameworks
+
+Critical business rule:
+Evaluate ALL applicable pricing policies and choose the minimum valid fare.
+
+Do NOT hardcode pricing policy precedence.
+
+Parking spot compatibility should be modeled minimally:
+
+* Compact → Motorcycle, Car
+* Large → Bus
+
+But parking allocation systems are OUT OF SCOPE.
+
+Do not implement:
+
+* parking inventory systems
+* reservation engines
+* slot allocation
+* gate management
+* occupancy tracking
+
+Focus heavily on:
+
+* pricing engine
+* edge-case correctness
+* policy composition
+* maintainability
+* extensibility

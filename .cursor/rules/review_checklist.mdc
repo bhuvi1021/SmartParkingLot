@@ -1,0 +1,32 @@
+---
+alwaysApply: false
+---
+# Final Engineering Review Checklist
+
+Before finalizing code, review for:
+
+1. Overengineering
+2. Unnecessary abstractions
+3. SOLID violations
+4. Naming clarity
+5. Readability
+6. Edge-case correctness
+7. Package organization
+8. Test quality
+9. Maintainability
+10. Simplicity
+
+Ensure:
+
+* policy evaluation is extensible
+* no hardcoded precedence
+* pricing logic remains composable
+* money handling is safe
+* time handling is deterministic
+
+The final code should feel:
+
+* intentionally designed
+* production-quality
+* simple but extensible
+* aligned with craftsmanship
